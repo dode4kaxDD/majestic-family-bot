@@ -1,0 +1,5 @@
+Ссылка для приглашения бота на сервер:
+
+https://discord.com/oauth2/authorize?client_id=1515094767539847268&permissions=402901248&integration_type=0&scope=bot+applications.commands
+
+Если Discord попросит выбрать сервер, выбери свой сервер семьи Majestic RP.
